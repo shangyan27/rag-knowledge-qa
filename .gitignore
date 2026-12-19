@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.streamlit/
+qdrant_data/
+qdrant_data2/
+*.py[cod]
